@@ -30,13 +30,36 @@ body {
 .contenedor-generadores-fila {
   display: flex;
   flex-direction: row;
-  justify-content: center;
+  justify-content: flex-star;
   gap: 15px;
   width: 100%;
-  max-width: 1500px;
+  max-width: 100%;
   margin: 0 auto;
   box-sizing: border-box;
+  padding: 15px 10px;
+ /* Propiedades para el deslizamiento horizontal: */
+  overflow-x: auto;  
+  overflow-y: hidden; 
+  white-space: nowrap; 
+  
+  /* Soportes de suavizado para pantallas táctiles (Celulares): */
+  -webkit-overflow-scrolling: touch;
 }
+
+/* Ajuste individual para las tarjetas dentro de la fila */
+.generador-card {
+  background-color: var(--bg-tarjeta);
+  border-radius: 12px;
+  padding: 16px;
+  
+  /* Congela el ancho de las tarjetas para que no se aplasten */
+  flex: 0 0 280px; 
+  
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
 
 .generador-card {
   background-color: var(--bg-tarjeta);
