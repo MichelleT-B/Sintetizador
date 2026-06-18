@@ -1,0 +1,16 @@
+<h2>Generador 4 (Ruido)</h2>
+<div class="control-grupo">
+  <label>Tipo de Ruido</label>
+  <select id="noise-type">
+    <option value="white">Ruido Blanco</option>
+    <option value="pink">Ruido Rosa</option>
+  </select>
+</div>
+<div class="control-grupo">
+  <label>Filtro de Corte: <span id="val-noise-filter">20000</span> Hz</label>
+  <input type="range" id="noise-filter" min="20" max="20000" value="20000" step="1">
+</div>
+<div class="control-grupo">
+  <label>Volumen Ruido: <span id="val-vol-noise">20</span>%</label>
+  <input type="range" id="vol-noise" min="0" max="100" value="20">
+</div>
